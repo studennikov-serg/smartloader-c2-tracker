@@ -4,12 +4,13 @@ Command-and-control (C2) infrastructure of **SmartLoader**, a LuaJIT-based loade
 repositories (fake AI tools, cheats, cracked software). The data is extracted automatically from public
 MalwareBazaar samples and refreshed daily.
 
-**Snapshot:** 2026-12-10 · 243 samples analysed · 45 C2 IPs · 2 Polygon contracts
+**Updated:** 2026-12-10 · 243 samples analysed (newest first seen 2026-12-06) · 45 C2 IPs · 2 Polygon contracts
 
 ## Why this exists
 
-When the snapshot was taken, ThreatFox listed only 10 of the 45 C2 addresses below, although every sample was
-already public on MalwareBazaar. 16 of the missing addresses, all seen in 2026 samples, were reported to ThreatFox during this work.
+At the first snapshot (2026-12-10), ThreatFox listed only 10 of the 45 C2 addresses extracted here, although every
+sample was already public on MalwareBazaar. Of the 45 addresses listed now, 10 were in ThreatFox before
+we reported them and 15 were reported by this project.
 
 ## How the data is produced
 
@@ -23,9 +24,9 @@ already public on MalwareBazaar. 16 of the missing addresses, all seen in 2026 s
 
 No sample is ever executed on Windows, and none of the listed infrastructure is contacted.
 
-## Current C2 (beacon observed in emulation, samples first seen since 2026-10)
+## Current C2 (beacon observed in emulation, last seen in samples since 2026-10-07)
 
-| C2 | samples | first seen | last seen | ThreatFox at publication |
+| C2 | samples | first seen | last seen | ThreatFox |
 |---|---|---|---|---|
 | `213[.]176[.]73[.]161:80` | 4 | 2026-10-21 | 2026-12-06 | submitted by us 2026-12-10 |
 | `213[.]176[.]73[.]130:80` | 2 | 2026-10-21 | 2026-12-06 | listed before us |
@@ -57,21 +58,20 @@ samples but never received a beacon in emulation. Treat those as lower confidenc
 
 ## Polygon dead-drop contracts
 
-| contract | selector | value on 2026-12-10 | used by samples |
+| contract | selector | current value (read on) | used by samples |
 |---|---|---|---|
-| `0x1823a9a0ec8e0c25dd957d0841e3d41a4474badc` | `0x3bc5de30` | `hxxp://2[.]26[.]124[.]108` | 2025-12 .. 2026-12 |
-| `0xd68910ed4d4a5a9badf9ec95604cae0f3378479b` | `0xb68d1809` | `hxxp://89[.]169[.]12[.]173` | 2025-03 .. 2025-12 |
+| `0x1823a9a0ec8e0c25dd957d0841e3d41a4474badc` | `0x3bc5de30` | `hxxp://2[.]26[.]124[.]108` (2026-12-10) | 2025-12 .. 2026-12 |
+| `0xd68910ed4d4a5a9badf9ec95604cae0f3378479b` | `0xb68d1809` | `hxxp://89[.]169[.]12[.]173` (2026-12-10) | 2025-03 .. 2025-12 |
 
 In emulation, the samples contact the hardcoded C2 first. When it gives no answer, they query the contract and send
 the same beacon to the address it returns. The contract therefore looks like a fallback, although the case where the C2
-answers was not fully traced. The oldest builds (2024-12 .. 2025-03) used a Pastebin dead drop
-instead.
+answers was not fully traced. The oldest builds (2024-12 .. 2025-03) used a Pastebin dead drop instead.
 
 ## Files
 
-- `data/c2.csv`: C2 IPs with sample counts, first and last seen, role, and ThreatFox status at publication.
+- `data/c2.csv`: C2 IPs with sample counts, first and last seen, role, and ThreatFox status.
 - `data/contracts.csv`: Polygon contracts, their getter selectors, and the current value.
-- `data/samples.csv`: every analysed sample (sha256, first seen, emulation result, C2, contract).
+- `data/samples.csv`: every analysed sample (sha256, first seen, emulation result, C2, contract, dead drop).
 
 ## Caveats
 
