@@ -14,39 +14,51 @@ ip,port,role,samples,first_seen_in_samples,last_seen_in_samples,threatfox_at_pub
 217.119.129.122,80,hardcoded C2 (beacon observed in emulation),1,2026-12-03,2026-12-03,listed before us,a41810fb675839e2ff8b5d4336dc84dc64db2936365189a031adb0fec022123a
 89.169.12.235,80,hardcoded C2 (beacon observed in emulation),29,2026-02-26,2026-12-02,listed before us,6243015993e270debfc9234938e183d33ba20d21b30f561fbd84aec91ed97c40
 213.176.73.151,80,hardcoded C2 (beacon observed in emulation),64,2026-02-26,2026-10-21,submitted by us 2026-12-10,7cf034d0988b0ac5d43f835aa38b1d764c2cfd8a5b708e56f13fd1accfecf22c
+94.156.154.6,80,hardcoded C2 (beacon observed in emulation),56,2026-10-21,2026-10-21,submitted by us 2026-12-11,0e95d71dd1708908d356d1fa541d4111cdccd1220d1d8742bfca33801b030d39
 89.169.12.245,80,hardcoded C2 (beacon observed in emulation),38,2026-03-20,2026-10-21,submitted by us 2026-12-10,2c2857a2df27609c8c403ad2c4d363f05bb0ea33b478f05a31a243b98073b6d4
 217.119.129.121,80,hardcoded C2 (beacon observed in emulation),37,2026-10-21,2026-10-21,listed before us,6ace604a850e29c4051326a137c50e83713eec0051db142d30a9594d009eeb21
+213.176.73.159,80,hardcoded C2 (beacon observed in emulation),35,2026-03-20,2026-10-21,submitted by us 2026-12-10,0769b77ace073e3352b844fdfd7ecaa2bcd9a689f589fc8fb579dcbd8b941209
 217.145.226.228,80,hardcoded C2 (beacon observed in emulation),33,2026-10-21,2026-10-21,submitted by us 2026-12-10,362ff79b9f75e6d043be032b1def963f979e24052031b06645f9db095baf7133
 94.156.154.48,80,hardcoded C2 (beacon observed in emulation),32,2026-10-21,2026-10-21,submitted by us 2026-12-10,b577e8ce59f4863270321d70db092e2d10f33f584096f533bcb9bf8a5695bfeb
-213.176.73.159,80,hardcoded C2 (beacon observed in emulation),24,2026-03-20,2026-10-21,submitted by us 2026-12-10,0769b77ace073e3352b844fdfd7ecaa2bcd9a689f589fc8fb579dcbd8b941209
 213.176.73.162,80,hardcoded C2 (beacon observed in emulation),23,2026-10-21,2026-10-21,listed before us,939d6b5c79de42c66f39ed98f0e45b730c852bf18380c08018b978012660b153
 217.119.129.99,80,hardcoded C2 (beacon observed in emulation),23,2026-04-07,2026-10-21,not listed,eee2d8effc5b0be997f93f1568ba228b997cd6c1cc59da635a862ad155dd1f59
-217.28.130.150,80,hardcoded C2 (beacon observed in emulation),23,2026-10-21,2026-10-21,not listed,2e2e02884062df219a818c80ef6599d11767c82244675656260dd489c9df9f1a
+217.28.130.150,80,hardcoded C2 (beacon observed in emulation),23,2026-10-21,2026-10-21,submitted by us 2026-12-11,2e2e02884062df219a818c80ef6599d11767c82244675656260dd489c9df9f1a
 94.156.154.50,80,hardcoded C2 (beacon observed in emulation),21,2026-10-21,2026-10-21,submitted by us 2026-12-10,ae9d07fe62180d0317975c68bed05225b2e6ee77ccb46f9f6bdab7844b3e9e7f
-94.156.154.6,80,hardcoded C2 (beacon observed in emulation),19,2026-10-21,2026-10-21,not listed,0e95d71dd1708908d356d1fa541d4111cdccd1220d1d8742bfca33801b030d39
-213.176.73.80,80,"embedded IP, no beacon in emulation (older builds)",18,2025-02-27,2026-10-21,not listed,
-94.156.114.56,80,"embedded IP, no beacon in emulation (older builds)",18,2025-02-27,2026-10-21,not listed,
+213.176.73.163,80,hardcoded C2 (beacon observed in emulation),19,2026-04-22,2026-10-21,submitted by us 2026-12-11,db5b936a26d443e37c66f3b2dd2577eb815f2d7a5ff4a5db785384647f0f6dae
+89.169.12.199,80,hardcoded C2 (beacon observed in emulation),18,2026-10-21,2026-10-21,submitted by us 2026-12-10,d75e3e7f4c64ab03ba9996775450cf3158c57f734569267e705572ae336f50e4
+213.176.73.80,80,hardcoded C2 (beacon observed in emulation),18,2025-02-27,2026-10-21,not listed,
+94.156.114.56,80,hardcoded C2 (beacon observed in emulation),18,2025-02-27,2026-10-21,not listed,
 213.176.72.213,80,hardcoded C2 (beacon observed in emulation),14,2026-10-19,2026-10-21,listed before us,a5ce1c5fabc788f715a5430795decffea2ab7d2e69a04b67c16a1f38c76e2ded
-89.169.12.199,80,hardcoded C2 (beacon observed in emulation),12,2026-10-21,2026-10-21,submitted by us 2026-12-10,d75e3e7f4c64ab03ba9996775450cf3158c57f734569267e705572ae336f50e4
-178.236.243.5,80,"embedded IP, no beacon in emulation (older builds)",9,2025-02-27,2026-10-21,not listed,
-80.66.81.11,80,"embedded IP, no beacon in emulation (older builds)",9,2025-02-27,2026-10-21,not listed,
-87.120.36.50,80,"embedded IP, no beacon in emulation (older builds)",9,2025-02-27,2026-10-21,not listed,
-159.255.37.200,80,"embedded IP, no beacon in emulation (older builds)",9,2025-02-27,2026-10-21,not listed,
-77.105.164.65,80,"embedded IP, no beacon in emulation (older builds)",9,2025-02-27,2026-10-21,not listed,
-144.31.57.67,80,hardcoded C2 (beacon observed in emulation),8,2026-04-07,2026-10-21,listed before us,7cd0b5035119c985bd9d6b9db6ae91a71a5e81dd8a3752a4c74d92398f1859b5
+144.31.57.67,80,hardcoded C2 (beacon observed in emulation),13,2026-04-07,2026-10-21,listed before us,7cd0b5035119c985bd9d6b9db6ae91a71a5e81dd8a3752a4c74d92398f1859b5
+178.236.243.5,80,hardcoded C2 (beacon observed in emulation),9,2025-02-27,2026-10-21,not listed,
+80.66.81.11,80,hardcoded C2 (beacon observed in emulation),9,2025-02-27,2026-10-21,not listed,
+87.120.36.50,80,hardcoded C2 (beacon observed in emulation),9,2025-02-27,2026-10-21,not listed,
+159.255.37.200,80,hardcoded C2 (beacon observed in emulation),9,2025-02-27,2026-10-21,not listed,
+77.105.164.65,80,hardcoded C2 (beacon observed in emulation),9,2025-02-27,2026-10-21,not listed,
+144.31.57.90,80,hardcoded C2 (beacon observed in emulation),5,2026-10-21,2026-10-21,submitted by us 2026-12-11,32a687cf0cf5ad1f472d20bf92b0d78f70924bf0f6126b916bcc2cc1efd6736f
 213.176.73.160,80,hardcoded C2 (beacon observed in emulation),4,2026-10-21,2026-10-21,submitted by us 2026-12-10,fa3f4a84bdfec442f6aca394490db1813a20e9e27e3cc1709f7037655cf2d5df
-89.169.12.202,80,hardcoded C2 (beacon observed in emulation),3,2026-10-21,2026-10-21,not listed,abcb58e63e2c32d374482cea2fb310b1448e12852ea7e89e600feac6ada5910e
-89.169.12.191,80,hardcoded C2 (beacon observed in emulation),2,2026-10-21,2026-10-21,not listed,d1a22434e0ae417ed48cadbb9db9091f7b871280aa26a763e45262325e13b03b
-2.27.14.48,80,hardcoded C2 (beacon observed in emulation),1,2026-10-21,2026-10-21,not listed,9728fa019df79217024b0da84935561dd3aac3db582b6a629a168d4824abe06f
+89.169.12.202,80,hardcoded C2 (beacon observed in emulation),3,2026-10-21,2026-10-21,submitted by us 2026-12-11,abcb58e63e2c32d374482cea2fb310b1448e12852ea7e89e600feac6ada5910e
+89.169.12.191,80,hardcoded C2 (beacon observed in emulation),2,2026-10-21,2026-10-21,submitted by us 2026-12-11,d1a22434e0ae417ed48cadbb9db9091f7b871280aa26a763e45262325e13b03b
+2.27.14.48,80,hardcoded C2 (beacon observed in emulation),1,2026-10-21,2026-10-21,submitted by us 2026-12-11,9728fa019df79217024b0da84935561dd3aac3db582b6a629a168d4824abe06f
+168.222.254.31,80,hardcoded C2 (beacon observed in emulation),1,2026-06-22,2026-06-22,not listed,7ba980da964f7c1e6e90364932cc8a4ea035d123dd4e2a8a61fb6a7df130e590
 178.17.59.88,80,hardcoded C2 (beacon observed in emulation),3,2025-12-12,2026-06-15,not listed,432d02c9cae47063fe0bdf821a76df6530d9c9c29351efc5cfcf3cc3dc09c019
+89.169.12.255,80,hardcoded C2 (beacon observed in emulation),1,2026-03-13,2026-03-13,not listed,6529cae1566c486d083972d72d93727ac1aed9a652c857819ceccd9951ff1cf8
 85.209.129.236,80,hardcoded C2 (beacon observed in emulation),1,2026-01-28,2026-01-28,not listed,29220ebfc242ac2dbc3cce2137365499cdc58497257c76afe200d50d9b0eb5fe
 80.66.85.142,80,hardcoded C2 (beacon observed in emulation),1,2025-12-11,2025-12-11,not listed,cb69e400baa013e05f71a998279bab86a8b21415d4763b0468fc77777e0df87b
-185.170.153.121,80,hardcoded C2 (beacon observed in emulation),1,2025-03-31,2025-03-31,not listed,e230b5c361b1293db1e988991e92e8981aebddda5fcc6be6b705cc75a88c31dc
-213.176.73.72,80,hardcoded C2 (beacon observed in emulation),1,2025-03-25,2025-03-25,not listed,1a25fc1d4e15c7583598ccd957adc0a165f2eee69e280aa13473e9369d1052e2
-95.164.53.100,80,"embedded IP, no beacon in emulation (older builds)",4,2025-03-24,2025-03-24,not listed,
-109.172.84.92,80,"embedded IP, no beacon in emulation (older builds)",1,2025-03-24,2025-03-24,not listed,
-193.233.16.91,80,"embedded IP, no beacon in emulation (older builds)",1,2025-03-24,2025-03-24,not listed,
-212.193.4.66,80,"embedded IP, no beacon in emulation (older builds)",1,2025-03-24,2025-03-24,not listed,
-77.105.164.40,80,"embedded IP, no beacon in emulation (older builds)",3,2024-12-02,2025-03-19,not listed,
-89.169.13.169,80,"embedded IP, no beacon in emulation (older builds)",3,2024-12-02,2025-03-19,not listed,
-92.42.96.203,80,"embedded IP, no beacon in emulation (older builds)",3,2024-12-02,2025-03-19,not listed,
+193.23.200.19,80,hardcoded C2 (beacon observed in emulation),1,2025-09-29,2025-09-29,not listed,29b5601e6bb8e38f6f0b19ab1c6714339fd632fabb239852ab8ffe4a5d5ac124
+94.156.154.121,80,hardcoded C2 (beacon observed in emulation),4,2025-09-08,2025-09-20,not listed,17c0ca4568ff689dc96cd2c047401af3d53856cf8e31a2a43a35da66a43fda35
+193.233.16.35,80,hardcoded C2 (beacon observed in emulation),2,2025-07-23,2025-07-27,listed before us,54b764bded221e9b859766d8e5957bad541d6478a560f3e298c18d46d59ac20a
+185.170.153.224,80,hardcoded C2 (beacon observed in emulation),1,2025-07-27,2025-07-27,not listed,54b764bded221e9b859766d8e5957bad541d6478a560f3e298c18d46d59ac20a
+213.176.73.34,80,hardcoded C2 (beacon observed in emulation),1,2025-07-21,2025-07-21,not listed,ab22fe6676376c083d4efeaf4793856c663771f05a1dbeec913e52fa05c8389b
+89.169.13.215,80,hardcoded C2 (beacon observed in emulation),1,2025-07-10,2025-07-10,listed before us,35791157dded06be340e9c9434d5b85397e491b19fe99fff0060455743255170
+77.105.164.178,80,hardcoded C2 (beacon observed in emulation),1,2025-06-23,2025-06-23,not listed,392c9a8527f5a867bbc542479b91ecee64c9b70ee253ae7dd1a1280a27ec6fb3
+95.164.53.45,80,hardcoded C2 (beacon observed in emulation),1,2025-06-23,2025-06-23,listed before us,7b53f6445615c5010cd41e6d61dc34b4d74a65f75c5e9761858829269c78eaa0
+185.170.153.121,80,hardcoded C2 (beacon observed in emulation),3,2025-03-31,2025-04-01,not listed,e230b5c361b1293db1e988991e92e8981aebddda5fcc6be6b705cc75a88c31dc
+213.176.73.72,80,hardcoded C2 (beacon observed in emulation),2,2025-03-25,2025-03-25,not listed,1a25fc1d4e15c7583598ccd957adc0a165f2eee69e280aa13473e9369d1052e2
+95.164.53.100,80,hardcoded C2 (beacon observed in emulation),4,2025-03-24,2025-03-24,not listed,
+109.172.84.92,80,hardcoded C2 (beacon observed in emulation),1,2025-03-24,2025-03-24,not listed,
+193.233.16.91,80,hardcoded C2 (beacon observed in emulation),1,2025-03-24,2025-03-24,not listed,
+212.193.4.66,80,hardcoded C2 (beacon observed in emulation),1,2025-03-24,2025-03-24,not listed,
+77.105.164.40,80,hardcoded C2 (beacon observed in emulation),3,2024-12-02,2025-03-19,not listed,
+89.169.13.169,80,hardcoded C2 (beacon observed in emulation),3,2024-12-02,2025-03-19,not listed,
+92.42.96.203,80,hardcoded C2 (beacon observed in emulation),3,2024-12-02,2025-03-19,not listed,

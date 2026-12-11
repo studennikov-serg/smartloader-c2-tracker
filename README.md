@@ -4,13 +4,13 @@ Command-and-control (C2) infrastructure of **SmartLoader**, a LuaJIT-based loade
 repositories (fake AI tools, cheats, cracked software). The data is extracted automatically from public
 MalwareBazaar samples and refreshed daily.
 
-**Updated:** 2026-12-11 · 838 samples analysed (newest first seen 2026-12-06) · 51 C2 IPs · 2 Polygon contracts
+**Updated:** 2026-12-11 · 838 samples analysed (newest first seen 2026-12-06) · 63 C2 IPs · 2 Polygon contracts
 
 ## Why this exists
 
 At the first snapshot (2026-12-10), ThreatFox listed only 10 of the 45 C2 addresses extracted here, although every
-sample was already public on MalwareBazaar. Of the 51 addresses listed now, 11 were in ThreatFox before
-we reported them and 15 were reported by this project.
+sample was already public on MalwareBazaar. Of the 63 addresses listed now, 14 were in ThreatFox before
+we reported them and 22 were reported by this project.
 
 ## How the data is produced
 
@@ -43,23 +43,32 @@ No sample is ever executed on Windows, and none of the listed infrastructure is 
 | `217[.]119[.]129[.]122:80` | 1 | 2026-12-03 | 2026-12-03 | listed before us |
 | `89[.]169[.]12[.]235:80` | 29 | 2026-02-26 | 2026-12-02 | listed before us |
 | `213[.]176[.]73[.]151:80` | 64 | 2026-02-26 | 2026-10-21 | submitted by us 2026-12-10 |
+| `94[.]156[.]154[.]6:80` | 56 | 2026-10-21 | 2026-10-21 | submitted by us 2026-12-11 |
 | `89[.]169[.]12[.]245:80` | 38 | 2026-03-20 | 2026-10-21 | submitted by us 2026-12-10 |
 | `217[.]119[.]129[.]121:80` | 37 | 2026-10-21 | 2026-10-21 | listed before us |
+| `213[.]176[.]73[.]159:80` | 35 | 2026-03-20 | 2026-10-21 | submitted by us 2026-12-10 |
 | `217[.]145[.]226[.]228:80` | 33 | 2026-10-21 | 2026-10-21 | submitted by us 2026-12-10 |
 | `94[.]156[.]154[.]48:80` | 32 | 2026-10-21 | 2026-10-21 | submitted by us 2026-12-10 |
-| `213[.]176[.]73[.]159:80` | 24 | 2026-03-20 | 2026-10-21 | submitted by us 2026-12-10 |
 | `213[.]176[.]73[.]162:80` | 23 | 2026-10-21 | 2026-10-21 | listed before us |
 | `217[.]119[.]129[.]99:80` | 23 | 2026-04-07 | 2026-10-21 | not listed |
-| `217[.]28[.]130[.]150:80` | 23 | 2026-10-21 | 2026-10-21 | not listed |
+| `217[.]28[.]130[.]150:80` | 23 | 2026-10-21 | 2026-10-21 | submitted by us 2026-12-11 |
 | `94[.]156[.]154[.]50:80` | 21 | 2026-10-21 | 2026-10-21 | submitted by us 2026-12-10 |
-| `94[.]156[.]154[.]6:80` | 19 | 2026-10-21 | 2026-10-21 | not listed |
+| `213[.]176[.]73[.]163:80` | 19 | 2026-04-22 | 2026-10-21 | submitted by us 2026-12-11 |
+| `89[.]169[.]12[.]199:80` | 18 | 2026-10-21 | 2026-10-21 | submitted by us 2026-12-10 |
+| `213[.]176[.]73[.]80:80` | 18 | 2025-02-27 | 2026-10-21 | not listed |
+| `94[.]156[.]114[.]56:80` | 18 | 2025-02-27 | 2026-10-21 | not listed |
 | `213[.]176[.]72[.]213:80` | 14 | 2026-10-19 | 2026-10-21 | listed before us |
-| `89[.]169[.]12[.]199:80` | 12 | 2026-10-21 | 2026-10-21 | submitted by us 2026-12-10 |
-| `144[.]31[.]57[.]67:80` | 8 | 2026-04-07 | 2026-10-21 | listed before us |
+| `144[.]31[.]57[.]67:80` | 13 | 2026-04-07 | 2026-10-21 | listed before us |
+| `178[.]236[.]243[.]5:80` | 9 | 2025-02-27 | 2026-10-21 | not listed |
+| `80[.]66[.]81[.]11:80` | 9 | 2025-02-27 | 2026-10-21 | not listed |
+| `87[.]120[.]36[.]50:80` | 9 | 2025-02-27 | 2026-10-21 | not listed |
+| `159[.]255[.]37[.]200:80` | 9 | 2025-02-27 | 2026-10-21 | not listed |
+| `77[.]105[.]164[.]65:80` | 9 | 2025-02-27 | 2026-10-21 | not listed |
+| `144[.]31[.]57[.]90:80` | 5 | 2026-10-21 | 2026-10-21 | submitted by us 2026-12-11 |
 | `213[.]176[.]73[.]160:80` | 4 | 2026-10-21 | 2026-10-21 | submitted by us 2026-12-10 |
-| `89[.]169[.]12[.]202:80` | 3 | 2026-10-21 | 2026-10-21 | not listed |
-| `89[.]169[.]12[.]191:80` | 2 | 2026-10-21 | 2026-10-21 | not listed |
-| `2[.]27[.]14[.]48:80` | 1 | 2026-10-21 | 2026-10-21 | not listed |
+| `89[.]169[.]12[.]202:80` | 3 | 2026-10-21 | 2026-10-21 | submitted by us 2026-12-11 |
+| `89[.]169[.]12[.]191:80` | 2 | 2026-10-21 | 2026-10-21 | submitted by us 2026-12-11 |
+| `2[.]27[.]14[.]48:80` | 1 | 2026-10-21 | 2026-10-21 | submitted by us 2026-12-11 |
 
 The full list is in [`data/c2.csv`](data/c2.csv). It also contains older addresses (2024-2025) that are embedded in
 samples but never received a beacon in emulation. Treat those as lower confidence.
