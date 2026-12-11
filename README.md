@@ -4,7 +4,7 @@ Command-and-control (C2) infrastructure of **SmartLoader**, a LuaJIT-based loade
 repositories (fake AI tools, cheats, cracked software). The data is extracted automatically from public
 MalwareBazaar samples and refreshed daily.
 
-**Updated:** 2026-12-10 · 243 samples analysed (newest first seen 2026-12-06) · 45 C2 IPs · 2 Polygon contracts
+**Updated:** 2026-12-11 · 243 samples analysed (newest first seen 2026-12-06) · 45 C2 IPs · 2 Polygon contracts
 
 ## Why this exists
 
@@ -60,8 +60,8 @@ samples but never received a beacon in emulation. Treat those as lower confidenc
 
 | contract | selector | current value (read on) | used by samples |
 |---|---|---|---|
-| `0x1823a9a0ec8e0c25dd957d0841e3d41a4474badc` | `0x3bc5de30` | `hxxp://2[.]26[.]124[.]108` (2026-12-10) | 2025-12 .. 2026-12 |
-| `0xd68910ed4d4a5a9badf9ec95604cae0f3378479b` | `0xb68d1809` | `hxxp://89[.]169[.]12[.]173` (2026-12-10) | 2025-03 .. 2025-12 |
+| `0x1823a9a0ec8e0c25dd957d0841e3d41a4474badc` | `0x3bc5de30` | `hxxp://2[.]26[.]124[.]108` (2026-12-11) | 2025-12 .. 2026-12 |
+| `0xd68910ed4d4a5a9badf9ec95604cae0f3378479b` | `0xb68d1809` | `hxxp://89[.]169[.]12[.]173` (2026-12-11) | 2025-03 .. 2025-12 |
 
 In emulation, the samples contact the hardcoded C2 first. When it gives no answer, they query the contract and send
 the same beacon to the address it returns. The contract therefore looks like a fallback, although the case where the C2
