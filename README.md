@@ -9,8 +9,8 @@ MalwareBazaar samples and refreshed daily.
 ## Why this exists
 
 At the first snapshot (2026-12-10), ThreatFox listed only 10 of the 45 C2 addresses extracted here, although every
-sample was already public on MalwareBazaar. Of the 63 addresses listed now, 14 were in ThreatFox before
-we reported them and 22 were reported by this project.
+sample was already public on MalwareBazaar. Of the 63 addresses listed now, 15 were in ThreatFox before
+we reported them and 21 were reported by this project.
 
 ## How the data is produced
 
@@ -53,7 +53,7 @@ No sample is ever executed on Windows, and none of the listed infrastructure is 
 | `217[.]119[.]129[.]99:80` | 23 | 2026-04-07 | 2026-10-21 | not listed |
 | `217[.]28[.]130[.]150:80` | 23 | 2026-10-21 | 2026-10-21 | submitted by us 2026-12-11 |
 | `94[.]156[.]154[.]50:80` | 21 | 2026-10-21 | 2026-10-21 | submitted by us 2026-12-10 |
-| `213[.]176[.]73[.]163:80` | 19 | 2026-04-22 | 2026-10-21 | submitted by us 2026-12-11 |
+| `213[.]176[.]73[.]163:80` | 19 | 2026-04-22 | 2026-10-21 | listed before us |
 | `89[.]169[.]12[.]199:80` | 18 | 2026-10-21 | 2026-10-21 | submitted by us 2026-12-10 |
 | `213[.]176[.]73[.]80:80` | 18 | 2025-02-27 | 2026-10-21 | not listed |
 | `94[.]156[.]114[.]56:80` | 18 | 2025-02-27 | 2026-10-21 | not listed |

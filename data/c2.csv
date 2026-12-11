@@ -24,7 +24,7 @@ ip,port,role,samples,first_seen_in_samples,last_seen_in_samples,threatfox_at_pub
 217.119.129.99,80,hardcoded C2 (beacon observed in emulation),23,2026-04-07,2026-10-21,not listed,eee2d8effc5b0be997f93f1568ba228b997cd6c1cc59da635a862ad155dd1f59
 217.28.130.150,80,hardcoded C2 (beacon observed in emulation),23,2026-10-21,2026-10-21,submitted by us 2026-12-11,2e2e02884062df219a818c80ef6599d11767c82244675656260dd489c9df9f1a
 94.156.154.50,80,hardcoded C2 (beacon observed in emulation),21,2026-10-21,2026-10-21,submitted by us 2026-12-10,ae9d07fe62180d0317975c68bed05225b2e6ee77ccb46f9f6bdab7844b3e9e7f
-213.176.73.163,80,hardcoded C2 (beacon observed in emulation),19,2026-04-22,2026-10-21,submitted by us 2026-12-11,db5b936a26d443e37c66f3b2dd2577eb815f2d7a5ff4a5db785384647f0f6dae
+213.176.73.163,80,hardcoded C2 (beacon observed in emulation),19,2026-04-22,2026-10-21,listed before us,db5b936a26d443e37c66f3b2dd2577eb815f2d7a5ff4a5db785384647f0f6dae
 89.169.12.199,80,hardcoded C2 (beacon observed in emulation),18,2026-10-21,2026-10-21,submitted by us 2026-12-10,d75e3e7f4c64ab03ba9996775450cf3158c57f734569267e705572ae336f50e4
 213.176.73.80,80,hardcoded C2 (beacon observed in emulation),18,2025-02-27,2026-10-21,not listed,
 94.156.114.56,80,hardcoded C2 (beacon observed in emulation),18,2025-02-27,2026-10-21,not listed,
