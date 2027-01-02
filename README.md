@@ -1,5 +1,7 @@
 # SmartLoader C2 tracker
 
+> **No longer updated since 2 January 2027.** This repository is archived and read-only, so issues are closed too. The data stays here as it was on that day; the words "daily" and "updated" below describe the time before it. New SmartLoader servers still go to [ThreatFox](https://threatfox.abuse.ch/browse/malware/win.smartloader/).
+
 Command-and-control (C2) infrastructure of **SmartLoader**, a LuaJIT-based loader distributed through fake GitHub
 repositories (fake AI tools, cheats, cracked software). The data is extracted automatically from public
 MalwareBazaar samples and refreshed daily.
